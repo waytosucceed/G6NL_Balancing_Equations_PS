@@ -1,0 +1,282 @@
+{
+  "heading": "G6_Addition and Subtraction Input/Output Tables, Balancing Equations",
+  "topics": [
+    {
+      "heading": "Addition and Subtraction Input/Output Tables, Balancing Equations",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["Find the Rule and Complete the Table"],
+    "type": "table",
+    "input": ["Subtract","Input","Output","600", "550", "480", "_____","_____","350","250","_____"],
+    "answer": ["430","400","200"]
+  },
+  {
+    "questionNo": 2,
+    "question": ["Find the Rule and Complete the Table"],
+    "type": "table",
+    "input": ["Subtract","Input","Output","890", "825", "_____", "675","490","_____","_____","525"],
+    "answer": ["740","425","590"]
+  },
+  {
+    "questionNo": 3,
+    "question": ["Which of the following numbers make the statement correct?<br>6072 − __ = 3008"],
+    "options": [
+      { "text": "2306" },
+      { "text": "2986" },
+      { "text": "3096" },
+      { "text": "3064" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 4,
+    "question": ["Calculate the missing number.<br>1122 + 109 = 2109 - __"],
+    "options": [
+      { "text": "887" },
+      { "text": "778" },
+      { "text": "787" },
+      { "text": "878" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which of the following is the missing number?<br>402 - __ = 212 - 87"],
+    "options": [
+      { "text": "211" },
+      { "text": "266" },
+      { "text": "277" },
+      { "text": "288" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": ["Calculate the missing digits for the given equation.<br>_0_0 + 1980 = 9000 - 2990"],
+    "options": [
+      { "text": "4,3" },
+      { "text": "6,3" },
+      { "text": "5,3" },
+      { "text": "7,9" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 7,
+    "question": ["Find the missing digit:<br>4_45 − 3011 = 1234"],
+    "options": [
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" },
+      { "text": "4" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["Solve 428 + 99 using the compensation method.<br>Step 1: 428 + 100 = 528<br>What is the next step?"],
+    "options": [
+      { "text": "Add 1" },
+      { "text": "Subtract 1" },
+      { "text": "Add 10" },
+      { "text": "Subtract 10" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": ["Solve 715 − 198 using compensation.<br>Step 1: 715 − 200 = 515<br>What is the next step?"],
+    "options": [
+      { "text": "Add 2" },
+      { "text": "Subtract 2" },
+      { "text": "Add 1" },
+      { "text": "Subtract 1" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 10,
+    "question": ["Aarav solved 832 − 299 like this:<br>Step 1: 832 − 300 = 532<br>Step 2: 532 − 1 = 531<br>What was his mistake?"],
+    "options": [
+      { "text": "He subtracted correctly" },
+      { "text": "He should have added 1 instead of subtracting" },
+      { "text": "He should have subtracted 2 instead" },
+      { "text": "He should have added 2 instead of subtracting" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["Meera solved 456 + 298 like this:<br>Step 1: 456 + 300 = 756<br>Step 2: 756 − 2 = 754<br>What's wrong?"],
+    "options": [
+      { "text": "Nothing, she used compensation correctly" },
+      { "text": "She should have added 2, not subtracted" },
+      { "text": "She should have subtracted 3 instead of 2" },
+      { "text": "She should have added 300 directly" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["Which of the following is the correct compensation method for solving 589 + 196?"],
+    "options": [
+      { "text": "589 + 200 = 789, then subtract 4" },
+      { "text": "589 + 190 = 779, then subtract 6" },
+      { "text": "589 + 196 = 785 directly" },
+      { "text": "589 + 195 = 784, then subtract 1" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 13,
+    "question": ["Balance the following subtraction equation:<br>7_8 − 352 = 426"],
+    "options": [
+      { "text": "6" },
+      { "text": "5" },
+      { "text": "7" },
+      { "text": "8" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 14,
+    "question": ["Fill in the missing digit:<br>3_4 − 189 = 145"],
+    "options": [
+      { "text": "0" },
+      { "text": "1" },
+      { "text": "2" },
+      { "text": "3" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": ["Complete the subtraction sentence:<br>680 − __ = 492 − 210"],
+    "options": [
+      { "text": "398" },
+      { "text": "198" },
+      { "text": "170" },
+      { "text": "252" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 16,
+    "question": ["Balance the subtraction sentence:<br>__ + 154 = 700 − 283"],
+    "options": [
+      { "text": "223" },
+      { "text": "263" },
+      { "text": "243" },
+      { "text": "273" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": ["Find the missing number:<br>__ + 309 = 900 − 478"],
+    "options": [
+      { "text": "123" },
+      { "text": "111" },
+      { "text": "113" },
+      { "text": "122" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 18,
+    "question": ["Solve 364 + 99 using the compensation method.<br>Step 1: 364 + 100 = 464<br>What is the next step?"],
+    "options": [
+      { "text": "Add 1" },
+      { "text": "Subtract 1" },
+      { "text": "Add 10" },
+      { "text": "Subtract 10" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 19,
+    "question": ["Solve 920 − 198 using compensation.<br>Step 1: 920 − 200 = 720<br>What is the next step?"],
+    "options": [
+      { "text": "Add 1" },
+      { "text": "Subtract 2" },
+      { "text": "Add 2" },
+      { "text": "Subtract 1" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 20,
+    "question": ["Aarav solved 743 − 399 like this:<br>Step 1: 743 − 400 = 343<br>Step 2: 343 − 1 = 342<br>What was his mistake?"],
+    "options": [
+      { "text": "He subtracted correctly" },
+      { "text": "He should have added 1 instead of subtracting" },
+      { "text": "He should have subtracted 2 instead" },
+      { "text": "He should have added 2 instead" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 21,
+    "question": ["Sania solved 528 + 297 like this:<br>Step 1: 528 + 300 = 828<br>Step 2: 828 − 3 = 825<br>What is wrong?"],
+    "options": [
+      { "text": "Nothing, her steps are correct" },
+      { "text": "She should have added 3, not subtracted" },
+      { "text": "She should have added 2" },
+      { "text": "Her first step is wrong" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 22,
+    "question": ["Which compensation method correctly solves 487 + 195?"],
+    "options": [
+      { "text": "487 + 200 = 687, then subtract 5" },
+      { "text": "487 + 190 = 677, then add 5" },
+      { "text": "487 + 195 = 682 directly" },
+      { "text": "487 + 100 = 587, then add 95" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 23,
+    "question": ["The distance from Rome to Berlin is 1,880 km.<br>The distance from Paris to Berlin is 1,050 km.<br>What is the distance from Rome to Paris?"],
+    "options": [
+      { "text": "830 km" },
+      { "text": "2,930 km" },
+      { "text": "1,050 km" },
+      { "text": "830 m" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/5.png"
+  },
+  {
+    "questionNo": 24,
+    "question": ["The distance from Tokyo to Shanghai is 1,750 km.<br>The distance from Seoul to Shanghai is 820 km.<br>What is the distance from Tokyo to Seoul?"],
+    "options": [
+      { "text": "9300 km" },
+      { "text": "2,570 km" },
+      { "text": "820 km" },
+      { "text": "930 km" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/6.png"
+  },
+  {
+    "questionNo": 25,
+    "question": ["The distance from Boston to Orlando is 1,450 km.<br>The distance from New York to Orlando is 1,200 km.<br>What is the distance from Boston to New York?"],
+    "options": [
+      { "text": "250 km" },
+      { "text": "2,650 km" },
+      { "text": "1,200 km" },
+      { "text": "2509 km" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/7.png"
+  }
+]
+
+
+    }
+  ]
+}
